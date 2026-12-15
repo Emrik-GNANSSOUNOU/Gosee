@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import "./globals.css";
 import { SITE_URL } from "@/lib/seo";
 
@@ -34,7 +35,17 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="fr">
-      <body className="bg-neutral-50 text-neutral-900 antialiased">{children}</body>
+      <body className="bg-neutral-50 text-neutral-900 antialiased">
+        {children}
+        <footer className="border-t border-neutral-200 bg-neutral-50">
+          <div className="mx-auto flex max-w-5xl flex-wrap items-center justify-between gap-2 px-4 py-6 text-sm text-neutral-500">
+            <p>© {new Date().getFullYear()} Gosee</p>
+            <Link href="/a-propos" className="font-medium text-neutral-600 hover:text-neutral-900">
+              À propos de Gosee
+            </Link>
+          </div>
+        </footer>
+      </body>
     </html>
   );
 }

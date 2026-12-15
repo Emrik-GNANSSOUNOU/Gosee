@@ -17,6 +17,12 @@ export const metadata: Metadata = {
 export default async function HomePage() {
   const lieux = await getAllLieux();
   const pays = dansLePaysPrincipal(lieux);
+  // Les lieux avec une vraie photo d'abord (ordre alphabétique conservé dans
+  // chaque groupe, le tri est stable) : la première impression de l'accueil
+  // ne doit pas être une rangée de visuels de remplacement.
+  const lieuxAccueil = [...lieux].sort(
+    (a, b) => Number(Boolean(b.photos?.length)) - Number(Boolean(a.photos?.length)),
+  );
 
   return (
     <main className="min-h-screen bg-neutral-50">
@@ -29,7 +35,7 @@ export default async function HomePage() {
         </header>
 
         <RecoBanner />
-        <LieuList lieux={lieux} activeCategory="all" />
+        <LieuList lieux={lieuxAccueil} activeCategory="all" />
       </div>
     </main>
   );
