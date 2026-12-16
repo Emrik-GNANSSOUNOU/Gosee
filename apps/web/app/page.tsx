@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
 import { LieuList } from "@/components/LieuList";
 import { RecoBanner } from "@/components/RecoBanner";
-import { dansLePaysPrincipal } from "@/lib/categories";
+import { SortieBanner } from "@/components/SortieBanner";
+import { categoriesDisponibles, dansLePaysPrincipal } from "@/lib/categories";
 import { getAllLieux } from "@/lib/lieux";
 import { absoluteUrl } from "@/lib/seo";
 
@@ -35,7 +36,12 @@ export default async function HomePage() {
         </header>
 
         <RecoBanner />
-        <LieuList lieux={lieuxAccueil} activeCategory="all" />
+        <SortieBanner />
+        <LieuList
+          lieux={lieuxAccueil}
+          activeCategory="all"
+          categories={categoriesDisponibles(lieux)}
+        />
       </div>
     </main>
   );

@@ -1,4 +1,4 @@
-import { dansLePays, type Category, type Lieu } from "@gosee/shared";
+import { CATEGORIES, dansLePays, type Category, type Lieu } from "@gosee/shared";
 
 // Textes propres à chaque page catégorie (titre, description, intro) : un
 // contenu distinct par page plutôt qu'une simple liste filtrée, pour que
@@ -45,6 +45,14 @@ export const CATEGORY_COPY: Record<Category, CategoryCopy> = {
     intro: () =>
       "Pirogue sur les lagunes, safari au petit matin, visite guidée d'une cité royale, journée en parc de loisirs : des expériences à vivre plutôt qu'à regarder.",
   },
+  restaurant: {
+    title: (pays) => `Où manger ${pays} ? Restaurants et maquis`,
+    h1: (pays) => `Restaurants ${pays}`,
+    description: (pays, n) =>
+      `${n} restaurants et maquis ${pays}, près des sites à visiter : adresse, contact et itinéraire pour une pause repas pendant votre sortie.`,
+    intro: () =>
+      "Une pause repas entre deux visites : restaurants, maquis et cafés situés près des lieux à découvrir, pour composer une sortie complète.",
+  },
 };
 
 // Pays majoritaire du catalogue (le marché affiché), « Bénin » à défaut.
@@ -64,4 +72,9 @@ export function paysPrincipal(lieux: Lieu[]): string {
 
 export function dansLePaysPrincipal(lieux: Lieu[]): string {
   return dansLePays(paysPrincipal(lieux));
+}
+
+// Catégories qui ont au moins un lieu (filtres, sitemap, pages catégorie).
+export function categoriesDisponibles(lieux: Lieu[]): Category[] {
+  return CATEGORIES.filter((c) => lieux.some((l) => l.category === c));
 }

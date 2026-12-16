@@ -49,6 +49,12 @@ alter table lieux drop constraint if exists lieux_category_check;
 alter table lieux add constraint lieux_category_check check (category in
   ('site_touristique','loisir','hotel','activite'));
 
+-- Restaurants (pilier « Créer sa sortie », oct. 2026) : nouvelle catégorie,
+-- importée depuis OpenStreetMap. Contrainte recréée pour l'autoriser.
+alter table lieux drop constraint if exists lieux_category_check;
+alter table lieux add constraint lieux_category_check check (category in
+  ('site_touristique','loisir','hotel','activite','restaurant'));
+
 -- Infos pratiques pour les recommandations personnalisées (oct. 2026) :
 -- prix lisible (sourcé quand trouvé), gamme/durée/ambiances/public en codes
 -- filtrables. infos_estimees = gamme/durée estimées faute de source publique.
@@ -66,6 +72,8 @@ alter table lieux add column if not exists alerte text;
 -- Creative Commons des photos Wikimedia Commons), oct. 2026.
 alter table lieux add column if not exists photo_credit text;
 alter table lieux add column if not exists photo_source text;
+-- Restaurant sur place (pause repas de « Créer sa sortie »), oct. 2026.
+alter table lieux add column if not exists restauration boolean not null default false;
 
 create index if not exists lieux_category_idx on lieux(category);
 create index if not exists lieux_department_idx on lieux(department);

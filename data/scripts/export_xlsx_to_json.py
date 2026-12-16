@@ -21,6 +21,7 @@ TYPE_TO_CATEGORY = {
     "Loisir": "loisir",
     "Hôtel": "hotel",
     "Activité": "activite",
+    "Restaurant": "restaurant",
 }
 
 # Les événements sont hors périmètre produit (pas d'agenda daté) : toute
@@ -108,6 +109,9 @@ def extra_fields(row, headers, offset):
         # Avertissement affiché en tête de fiche (sécurité, fermeture...) ;
         # un lieu en alerte n'est jamais proposé par les recommandations.
         "alerte": extra.get("Alerte"),
+        # Restaurant sur place (hôtel-restaurant, restaurant d'un site) : peut
+        # accueillir la pause repas de « Créer sa sortie ».
+        "restauration": str(extra.get("Restauration sur place") or "").lower() == "oui",
         # Vraie photo (Wikimedia Commons via fetch_commons_photos.py, ou
         # saisie à la main) + crédit exigé par sa licence.
         "photos": [extra["Photo"]] if extra.get("Photo") else None,
@@ -169,6 +173,10 @@ def rows_from_sheet_2(ws):
 def main():
     wb = openpyxl.load_workbook(XLSX_PATH, data_only=True)
     lieux = list(rows_from_sheet_1(wb.worksheets[0])) + list(rows_from_sheet_2(wb.worksheets[1]))
+    # Feuilles suivantes (ex. « Restaurants (OSM) », import_osm_restaurants.py) :
+    # même format de colonnes que la feuille Hôtels-Activités.
+    for ws in wb.worksheets[2:]:
+        lieux += list(rows_from_sheet_2(ws))
 
     # La colonne "Remarque" (fermeture temporaire, statut incertain...) n'a
     # pas sa propre colonne en base : elle rejoint la description, visible
