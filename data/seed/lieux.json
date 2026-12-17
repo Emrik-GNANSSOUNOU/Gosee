@@ -31,9 +31,11 @@
     "infos_estimees": false,
     "alerte": null,
     "restauration": false,
-    "photos": null,
-    "photo_credit": null,
-    "photo_source": null,
+    "photos": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Paroisse_Sainte-Rita_de_Cotonou.jpg/1920px-Paroisse_Sainte-Rita_de_Cotonou.jpg"
+    ],
+    "photo_credit": "Photo : Charbel1719 — CC BY-SA 4.0, via Wikimedia Commons",
+    "photo_source": "https://commons.wikimedia.org/wiki/File:Paroisse_Sainte-Rita_de_Cotonou.jpg",
     "slug": "eglise-sainte-rita"
   },
   {
@@ -69,9 +71,11 @@
     "infos_estimees": false,
     "alerte": null,
     "restauration": false,
-    "photos": null,
-    "photo_credit": null,
-    "photo_source": null,
+    "photos": [
+      "https://upload.wikimedia.org/wikipedia/commons/4/49/Fondation_Zinsou_in_Cotonou_2015.jpg"
+    ],
+    "photo_credit": "Photo : David Stanley — CC BY 2.0, via Wikimedia Commons",
+    "photo_source": "https://commons.wikimedia.org/wiki/File:Fondation_Zinsou_in_Cotonou_2015.jpg",
     "slug": "fondation-zinsou"
   },
   {
@@ -183,9 +187,11 @@
     "infos_estimees": true,
     "alerte": null,
     "restauration": false,
-    "photos": null,
-    "photo_credit": null,
-    "photo_source": null,
+    "photos": [
+      "https://upload.wikimedia.org/wikipedia/commons/e/ec/Stade_de_l%27amiti%C3%A9_de_Cotonou.jpg"
+    ],
+    "photo_credit": "Photo : Sdansou — CC BY-SA 4.0, via Wikimedia Commons",
+    "photo_source": "https://commons.wikimedia.org/wiki/File:Stade_de_l%27amiti%C3%A9_de_Cotonou.jpg",
     "slug": "stade-de-l-amitie"
   },
   {
@@ -500,9 +506,11 @@
     "infos_estimees": true,
     "alerte": null,
     "restauration": false,
-    "photos": null,
-    "photo_credit": null,
-    "photo_source": null,
+    "photos": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Gate_of_Porto_Novo_ethnographic_museum_Benin_Dec_2017.jpg/1920px-Gate_of_Porto_Novo_ethnographic_museum_Benin_Dec_2017.jpg"
+    ],
+    "photo_credit": "Photo : Kulttuurinavigaattori — CC BY-SA 4.0, via Wikimedia Commons",
+    "photo_source": "https://commons.wikimedia.org/wiki/File:Gate_of_Porto_Novo_ethnographic_museum_Benin_Dec_2017.jpg",
     "slug": "musee-ethnographique-alexandre-senou-adande"
   },
   {
@@ -538,9 +546,11 @@
     "infos_estimees": true,
     "alerte": null,
     "restauration": true,
-    "photos": null,
-    "photo_credit": null,
-    "photo_source": null,
+    "photos": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Shop_at_Songhai_Center_Porto_Novo_Benin.JPG/1920px-Shop_at_Songhai_Center_Porto_Novo_Benin.JPG"
+    ],
+    "photo_credit": "Photo : Sophie Graubert — CC BY-SA 3.0, via Wikimedia Commons",
+    "photo_source": "https://commons.wikimedia.org/wiki/File:Shop_at_Songhai_Center_Porto_Novo_Benin.JPG",
     "slug": "centre-songhai"
   },
   {
@@ -615,9 +625,11 @@
     "infos_estimees": true,
     "alerte": null,
     "restauration": false,
-    "photos": null,
-    "photo_credit": null,
-    "photo_source": null,
+    "photos": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Le_mus%C3%A9e_Akaba_idena_de_K%C3%A9tou.jpg/1920px-Le_mus%C3%A9e_Akaba_idena_de_K%C3%A9tou.jpg"
+    ],
+    "photo_credit": "Photo : Rachad sanoussi — CC BY-SA 4.0, via Wikimedia Commons",
+    "photo_source": "https://commons.wikimedia.org/wiki/File:Le_mus%C3%A9e_Akaba_idena_de_K%C3%A9tou.jpg",
     "slug": "cite-royale-de-ketou"
   },
   {
@@ -690,9 +702,11 @@
     "infos_estimees": true,
     "alerte": null,
     "restauration": false,
-    "photos": null,
-    "photo_credit": null,
-    "photo_source": null,
+    "photos": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Ita_pob%C3%A9_devant_palais_royal_de_pob%C3%A9.jpg/1920px-Ita_pob%C3%A9_devant_palais_royal_de_pob%C3%A9.jpg"
+    ],
+    "photo_credit": "Photo : Rachad sanoussi — CC BY-SA 4.0, via Wikimedia Commons",
+    "photo_source": "https://commons.wikimedia.org/wiki/File:Ita_pob%C3%A9_devant_palais_royal_de_pob%C3%A9.jpg",
     "slug": "ville-de-pobe"
   },
   {
@@ -767,9 +781,11 @@
     "infos_estimees": false,
     "alerte": null,
     "restauration": false,
-    "photos": null,
-    "photo_credit": null,
-    "photo_source": null,
+    "photos": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Place_Goho_Abomey.jpg/1920px-Place_Goho_Abomey.jpg"
+    ],
+    "photo_credit": "Photo : Rachad sanoussi — CC BY-SA 4.0, via Wikimedia Commons",
+    "photo_source": "https://commons.wikimedia.org/wiki/File:Place_Goho_Abomey.jpg",
     "slug": "place-behanzin-place-goho"
   },
   {
@@ -844,9 +860,11 @@
     "infos_estimees": true,
     "alerte": null,
     "restauration": false,
-    "photos": null,
-    "photo_credit": null,
-    "photo_source": null,
+    "photos": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Grotte_mariale_d%27Arigbo_1.jpg/1920px-Grotte_mariale_d%27Arigbo_1.jpg"
+    ],
+    "photo_credit": "Photo : Chedwiki — CC BY-SA 3.0, via Wikimedia Commons",
+    "photo_source": "https://commons.wikimedia.org/wiki/File:Grotte_mariale_d%27Arigbo_1.jpg",
     "slug": "grotte-mariale-de-dassa-zoume"
   },
   {
@@ -882,9 +900,11 @@
     "infos_estimees": true,
     "alerte": null,
     "restauration": false,
-    "photos": null,
-    "photo_credit": null,
-    "photo_source": null,
+    "photos": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Palais_royal_de_Savalou.jpg/1920px-Palais_royal_de_Savalou.jpg"
+    ],
+    "photo_credit": "Photo : Chado07 — CC BY-SA 4.0, via Wikimedia Commons",
+    "photo_source": "https://commons.wikimedia.org/wiki/File:Palais_royal_de_Savalou.jpg",
     "slug": "savalou-ville-historique-culte-vaudou"
   },
   {
@@ -961,9 +981,11 @@
     "infos_estimees": true,
     "alerte": null,
     "restauration": false,
-    "photos": null,
-    "photo_credit": null,
-    "photo_source": null,
+    "photos": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Pirogue_sur_le_lac_Ah%C3%A9m%C3%A9_%C3%A0_Possotom%C3%A9.jpg/1920px-Pirogue_sur_le_lac_Ah%C3%A9m%C3%A9_%C3%A0_Possotom%C3%A9.jpg"
+    ],
+    "photo_credit": "Photo : Fawaz.tairou — CC BY-SA 4.0, via Wikimedia Commons",
+    "photo_source": "https://commons.wikimedia.org/wiki/File:Pirogue_sur_le_lac_Ah%C3%A9m%C3%A9_%C3%A0_Possotom%C3%A9.jpg",
     "slug": "village-de-possotome"
   },
   {
@@ -1000,9 +1022,11 @@
     "infos_estimees": false,
     "alerte": null,
     "restauration": false,
-    "photos": null,
-    "photo_credit": null,
-    "photo_source": null,
+    "photos": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Bouche_du_Roy_vue_de_face.jpg/1920px-Bouche_du_Roy_vue_de_face.jpg"
+    ],
+    "photo_credit": "Photo : BILLA1994 — CC BY-SA 4.0, via Wikimedia Commons",
+    "photo_source": "https://commons.wikimedia.org/wiki/File:Bouche_du_Roy_vue_de_face.jpg",
     "slug": "bouche-du-roy"
   },
   {
@@ -1036,9 +1060,11 @@
     "infos_estimees": true,
     "alerte": null,
     "restauration": false,
-    "photos": null,
-    "photo_credit": null,
-    "photo_source": null,
+    "photos": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Entr%C3%A9e_pr%C3%A9fecture_de_Lokossa_au_B%C3%A9nin_01.jpg/1920px-Entr%C3%A9e_pr%C3%A9fecture_de_Lokossa_au_B%C3%A9nin_01.jpg"
+    ],
+    "photo_credit": "Photo : Adoscam — CC BY-SA 4.0, via Wikimedia Commons",
+    "photo_source": "https://commons.wikimedia.org/wiki/File:Entr%C3%A9e_pr%C3%A9fecture_de_Lokossa_au_B%C3%A9nin_01.jpg",
     "slug": "ville-de-lokossa"
   },
   {
@@ -1115,9 +1141,11 @@
     "infos_estimees": true,
     "alerte": null,
     "restauration": false,
-    "photos": null,
-    "photo_credit": null,
-    "photo_source": null,
+    "photos": [
+      "https://upload.wikimedia.org/wikipedia/commons/9/9d/Tata_somba_otamari.jpg"
+    ],
+    "photo_credit": "Photo : Justin ABADJAYE — CC BY-SA 4.0, via Wikimedia Commons",
+    "photo_source": "https://commons.wikimedia.org/wiki/File:Tata_somba_otamari.jpg",
     "slug": "villages-tata-somba"
   },
   {
@@ -1231,9 +1259,11 @@
     "infos_estimees": true,
     "alerte": "Proche des zones frontalières formellement déconseillées du nord. Renseignez-vous sur la situation sécuritaire avant de partir.",
     "restauration": false,
-    "photos": null,
-    "photo_credit": null,
-    "photo_source": null,
+    "photos": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Vue_panoramique_de_la_cha%C3%AEne_d%27Atacora.jpg/1920px-Vue_panoramique_de_la_cha%C3%AEne_d%27Atacora.jpg"
+    ],
+    "photo_credit": "Photo : Abdoul-Azize BOUKARY — CC BY-SA 4.0, via Wikimedia Commons",
+    "photo_source": "https://commons.wikimedia.org/wiki/File:Vue_panoramique_de_la_cha%C3%AEne_d%27Atacora.jpg",
     "slug": "chaine-de-l-atacora"
   },
   {
@@ -1267,9 +1297,11 @@
     "infos_estimees": true,
     "alerte": null,
     "restauration": false,
-    "photos": null,
-    "photo_credit": null,
-    "photo_source": null,
+    "photos": [
+      "https://upload.wikimedia.org/wikipedia/commons/2/24/Paysage_dans_la_for%C3%AAt_de_Wari_Maro_%28B%C3%A9nin%29.jpg"
+    ],
+    "photo_credit": "Photo : KAKPO Sunday Berlioz — CC BY-SA 4.0, via Wikimedia Commons",
+    "photo_source": "https://commons.wikimedia.org/wiki/File:Paysage_dans_la_for%C3%AAt_de_Wari_Maro_(B%C3%A9nin).jpg",
     "slug": "foret-classee-de-wari-maro"
   },
   {
@@ -1303,9 +1335,11 @@
     "infos_estimees": true,
     "alerte": null,
     "restauration": false,
-    "photos": null,
-    "photo_credit": null,
-    "photo_source": null,
+    "photos": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Bassila_roundabout.jpg/1920px-Bassila_roundabout.jpg"
+    ],
+    "photo_credit": "Photo : Bassilois — CC BY-SA 3.0, via Wikimedia Commons",
+    "photo_source": "https://commons.wikimedia.org/wiki/File:Bassila_roundabout.jpg",
     "slug": "village-de-bassila"
   },
   {
@@ -1341,9 +1375,11 @@
     "infos_estimees": true,
     "alerte": null,
     "restauration": false,
-    "photos": null,
-    "photo_credit": null,
-    "photo_source": null,
+    "photos": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Parakoupleinairmuseum.jpg/1920px-Parakoupleinairmuseum.jpg"
+    ],
+    "photo_credit": "Photo : UXrocks — CC BY 3.0, via Wikimedia Commons",
+    "photo_source": "https://commons.wikimedia.org/wiki/File:Parakoupleinairmuseum.jpg",
     "slug": "musee-de-plein-air-de-parakou"
   },
   {
@@ -1378,9 +1414,11 @@
     "infos_estimees": true,
     "alerte": null,
     "restauration": false,
-    "photos": null,
-    "photo_credit": null,
-    "photo_source": null,
+    "photos": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Mus%C3%A9e_palais_royal_de_Danri_%C3%A0_Nikki_au_B%C3%A9nin_02.jpg/1920px-Mus%C3%A9e_palais_royal_de_Danri_%C3%A0_Nikki_au_B%C3%A9nin_02.jpg"
+    ],
+    "photo_credit": "Photo : Saliousoft — CC BY-SA 4.0, via Wikimedia Commons",
+    "photo_source": "https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_palais_royal_de_Danri_%C3%A0_Nikki_au_B%C3%A9nin_02.jpg",
     "slug": "palais-royal-de-nikki"
   },
   {
@@ -1416,9 +1454,11 @@
     "infos_estimees": false,
     "alerte": "Zone formellement déconseillée aux voyageurs (risque d'attaques terroristes et d'enlèvements, frontière nord). Vérifiez les conseils aux voyageurs de votre pays avant tout déplacement.",
     "restauration": false,
-    "photos": null,
-    "photo_credit": null,
-    "photo_source": null,
+    "photos": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/La_boule_du_monde%2C_Chutes_de_koudou%2C_Parc_W%2C_Benin.jpg/1920px-La_boule_du_monde%2C_Chutes_de_koudou%2C_Parc_W%2C_Benin.jpg"
+    ],
+    "photo_credit": "Photo : Juanlopezvillar — CC BY-SA 4.0, via Wikimedia Commons",
+    "photo_source": "https://commons.wikimedia.org/wiki/File:La_boule_du_monde,_Chutes_de_koudou,_Parc_W,_Benin.jpg",
     "slug": "parc-national-du-w"
   },
   {
@@ -1453,9 +1493,11 @@
     "infos_estimees": true,
     "alerte": "Zone formellement déconseillée aux voyageurs (risque d'attaques terroristes et d'enlèvements, frontière nord). Vérifiez les conseils aux voyageurs de votre pays avant tout déplacement.",
     "restauration": false,
-    "photos": null,
-    "photo_credit": null,
-    "photo_source": null,
+    "photos": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/On_the_edge_from_the_Niger_river%2C_Malanville.jpg/1920px-On_the_edge_from_the_Niger_river%2C_Malanville.jpg"
+    ],
+    "photo_credit": "Photo : Banasylve — CC BY-SA 4.0, via Wikimedia Commons",
+    "photo_source": "https://commons.wikimedia.org/wiki/File:On_the_edge_from_the_Niger_river,_Malanville.jpg",
     "slug": "fleuve-niger-rives"
   },
   {
@@ -1672,9 +1714,11 @@
     "infos_estimees": true,
     "alerte": null,
     "restauration": false,
-    "photos": null,
-    "photo_credit": null,
-    "photo_source": null,
+    "photos": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Plage_de_la_Route_des_P%C3%AAches_au_B%C3%A9nin_01.jpg/1920px-Plage_de_la_Route_des_P%C3%AAches_au_B%C3%A9nin_01.jpg"
+    ],
+    "photo_credit": "Photo : Fawaz.tairou — CC BY-SA 4.0, via Wikimedia Commons",
+    "photo_source": "https://commons.wikimedia.org/wiki/File:Plage_de_la_Route_des_P%C3%AAches_au_B%C3%A9nin_01.jpg",
     "slug": "balade-route-des-peches"
   },
   {
@@ -2076,9 +2120,11 @@
     "infos_estimees": false,
     "alerte": null,
     "restauration": false,
-    "photos": null,
-    "photo_credit": null,
-    "photo_source": null,
+    "photos": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Marche_ouando_porto-novo.jpg/1920px-Marche_ouando_porto-novo.jpg"
+    ],
+    "photo_credit": "Photo : Babylas — CC BY-SA 3.0, via Wikimedia Commons",
+    "photo_source": "https://commons.wikimedia.org/wiki/File:Marche_ouando_porto-novo.jpg",
     "slug": "visite-du-grand-marche-de-porto-novo"
   },
   {
@@ -2518,9 +2564,11 @@
     "infos_estimees": true,
     "alerte": null,
     "restauration": false,
-    "photos": null,
-    "photo_credit": null,
-    "photo_source": null,
+    "photos": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Grotte_mariale_d%27Arigbo_1.jpg/1920px-Grotte_mariale_d%27Arigbo_1.jpg"
+    ],
+    "photo_credit": "Photo : Chedwiki — CC BY-SA 3.0, via Wikimedia Commons",
+    "photo_source": "https://commons.wikimedia.org/wiki/File:Grotte_mariale_d%27Arigbo_1.jpg",
     "slug": "pelerinage-a-la-grotte-mariale-de-dassa"
   },
   {
@@ -2555,9 +2603,11 @@
     "infos_estimees": true,
     "alerte": null,
     "restauration": false,
-    "photos": null,
-    "photo_credit": null,
-    "photo_source": null,
+    "photos": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/The_Dankoli_Vodoun_temple_at_Savalou_in_B%C3%A9nin_01.jpg/1920px-The_Dankoli_Vodoun_temple_at_Savalou_in_B%C3%A9nin_01.jpg"
+    ],
+    "photo_credit": "Photo : Adoscam — CC BY-SA 4.0, via Wikimedia Commons",
+    "photo_source": "https://commons.wikimedia.org/wiki/File:The_Dankoli_Vodoun_temple_at_Savalou_in_B%C3%A9nin_01.jpg",
     "slug": "visite-du-sanctuaire-vaudou-de-dankoli"
   },
   {
@@ -2592,9 +2642,11 @@
     "infos_estimees": true,
     "alerte": null,
     "restauration": false,
-    "photos": null,
-    "photo_credit": null,
-    "photo_source": null,
+    "photos": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Palais_royal_de_Savalou.jpg/1920px-Palais_royal_de_Savalou.jpg"
+    ],
+    "photo_credit": "Photo : Chado07 — CC BY-SA 4.0, via Wikimedia Commons",
+    "photo_source": "https://commons.wikimedia.org/wiki/File:Palais_royal_de_Savalou.jpg",
     "slug": "visite-du-palais-royal-de-savalou"
   },
   {
@@ -2781,9 +2833,11 @@
     "infos_estimees": false,
     "alerte": null,
     "restauration": false,
-    "photos": null,
-    "photo_credit": null,
-    "photo_source": null,
+    "photos": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Barque_motoris%C3%A9e_%C3%A0_la_bouche_du_Roy_sur_le_fleuve_Mono.jpg/1920px-Barque_motoris%C3%A9e_%C3%A0_la_bouche_du_Roy_sur_le_fleuve_Mono.jpg"
+    ],
+    "photo_credit": "Photo : Minyimin — CC BY-SA 4.0, via Wikimedia Commons",
+    "photo_source": "https://commons.wikimedia.org/wiki/File:Barque_motoris%C3%A9e_%C3%A0_la_bouche_du_Roy_sur_le_fleuve_Mono.jpg",
     "slug": "sortie-bateau-vers-la-bouche-du-roy"
   },
   {
@@ -2930,9 +2984,11 @@
     "infos_estimees": false,
     "alerte": "Zone formellement déconseillée aux voyageurs (risque d'attaques terroristes et d'enlèvements, frontière nord). Vérifiez les conseils aux voyageurs de votre pays avant tout déplacement.",
     "restauration": false,
-    "photos": null,
-    "photo_credit": null,
-    "photo_source": null,
+    "photos": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Une_vue_du_Parc_de_la_Pendjari.jpg/1920px-Une_vue_du_Parc_de_la_Pendjari.jpg"
+    ],
+    "photo_credit": "Photo : Gildasjr — CC BY-SA 4.0, via Wikimedia Commons",
+    "photo_source": "https://commons.wikimedia.org/wiki/File:Une_vue_du_Parc_de_la_Pendjari.jpg",
     "slug": "safari-au-parc-national-de-la-pendjari"
   },
   {
@@ -2968,9 +3024,11 @@
     "infos_estimees": true,
     "alerte": null,
     "restauration": false,
-    "photos": null,
-    "photo_credit": null,
-    "photo_source": null,
+    "photos": [
+      "https://upload.wikimedia.org/wikipedia/commons/9/9d/Tata_somba_otamari.jpg"
+    ],
+    "photo_credit": "Photo : Justin ABADJAYE — CC BY-SA 4.0, via Wikimedia Commons",
+    "photo_source": "https://commons.wikimedia.org/wiki/File:Tata_somba_otamari.jpg",
     "slug": "visite-des-villages-tata-somba"
   },
   {
@@ -3147,9 +3205,11 @@
     "infos_estimees": true,
     "alerte": null,
     "restauration": false,
-    "photos": null,
-    "photo_credit": null,
-    "photo_source": null,
+    "photos": [
+      "https://upload.wikimedia.org/wikipedia/commons/2/24/Paysage_dans_la_for%C3%AAt_de_Wari_Maro_%28B%C3%A9nin%29.jpg"
+    ],
+    "photo_credit": "Photo : KAKPO Sunday Berlioz — CC BY-SA 4.0, via Wikimedia Commons",
+    "photo_source": "https://commons.wikimedia.org/wiki/File:Paysage_dans_la_for%C3%AAt_de_Wari_Maro_(B%C3%A9nin).jpg",
     "slug": "decouverte-de-la-foret-classee-de-wari-maro"
   },
   {
@@ -3294,9 +3354,11 @@
     "infos_estimees": true,
     "alerte": null,
     "restauration": false,
-    "photos": null,
-    "photo_credit": null,
-    "photo_source": null,
+    "photos": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Parakoupleinairmuseum.jpg/1920px-Parakoupleinairmuseum.jpg"
+    ],
+    "photo_credit": "Photo : UXrocks — CC BY 3.0, via Wikimedia Commons",
+    "photo_source": "https://commons.wikimedia.org/wiki/File:Parakoupleinairmuseum.jpg",
     "slug": "visite-du-musee-de-plein-air-de-parakou"
   },
   {
@@ -3366,9 +3428,11 @@
     "infos_estimees": false,
     "alerte": "Zone formellement déconseillée aux voyageurs (risque d'attaques terroristes et d'enlèvements, frontière nord). Vérifiez les conseils aux voyageurs de votre pays avant tout déplacement.",
     "restauration": false,
-    "photos": null,
-    "photo_credit": null,
-    "photo_source": null,
+    "photos": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/La_boule_du_monde%2C_Chutes_de_koudou%2C_Parc_W%2C_Benin.jpg/1920px-La_boule_du_monde%2C_Chutes_de_koudou%2C_Parc_W%2C_Benin.jpg"
+    ],
+    "photo_credit": "Photo : Juanlopezvillar — CC BY-SA 4.0, via Wikimedia Commons",
+    "photo_source": "https://commons.wikimedia.org/wiki/File:La_boule_du_monde,_Chutes_de_koudou,_Parc_W,_Benin.jpg",
     "slug": "safari-au-parc-national-du-w"
   }
 ]
