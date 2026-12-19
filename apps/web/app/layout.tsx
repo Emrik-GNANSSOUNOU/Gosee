@@ -26,6 +26,10 @@ export const metadata: Metadata = {
     title: defaultTitle,
     description: defaultDescription,
   },
+  // Propriété Google Search Console (validation par balise HTML).
+  verification: {
+    google: "9ovSn9-mSqhwrI1QaOfX2wbGGZrkllyrAhXOozsKQsc",
+  },
 };
 
 export default function RootLayout({
