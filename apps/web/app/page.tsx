@@ -58,11 +58,11 @@ export default async function HomePage() {
       if (groupe[i] && incontournables.length < TAILLE_RANGEE) incontournables.push(groupe[i]);
     }
   }
-  // L'affiche change chaque jour parmi les 5 premiers incontournables.
+  // L'affiche change chaque jour parmi les 5 sites les plus attrayants (des
+  // photos de lieux, plus parlantes en grand que celles d'une activité).
+  const candidatsAffiche = (parCategorie[0]?.length ? parCategorie[0] : incontournables).slice(0, 5);
   const jour = Math.floor(Date.now() / 86_400_000);
-  const affiche = incontournables.length
-    ? incontournables[jour % Math.min(5, incontournables.length)]
-    : null;
+  const affiche = candidatsAffiche.length ? candidatsAffiche[jour % candidatsAffiche.length] : null;
 
   return (
     <main className="min-h-screen bg-neutral-950 pb-12 text-white">
