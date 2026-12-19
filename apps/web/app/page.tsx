@@ -46,10 +46,18 @@ export default async function HomePage() {
   const pays = dansLePaysPrincipal(lieux);
   const categories = categoriesDisponibles(lieux);
 
-  const incontournables = lieux
-    .filter((l) => aPhoto(l) && l.category !== "hotel")
-    .sort(parAttrait)
-    .slice(0, TAILLE_RANGEE);
+  // Incontournables : on alterne les catégories (le meilleur site, la
+  // meilleure activité, le meilleur loisir...) pour ne pas recopier le début
+  // de la rangée « Sites touristiques ».
+  const parCategorie = ORDRE_RANGEES.filter((c) => c !== "hotel").map((c) =>
+    lieux.filter((l) => l.category === c && aPhoto(l)).sort(parAttrait),
+  );
+  const incontournables: Lieu[] = [];
+  for (let i = 0; incontournables.length < TAILLE_RANGEE && parCategorie.some((g) => i < g.length); i++) {
+    for (const groupe of parCategorie) {
+      if (groupe[i] && incontournables.length < TAILLE_RANGEE) incontournables.push(groupe[i]);
+    }
+  }
   // L'affiche change chaque jour parmi les 5 premiers incontournables.
   const jour = Math.floor(Date.now() / 86_400_000);
   const affiche = incontournables.length
