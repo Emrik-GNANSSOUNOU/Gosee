@@ -25,7 +25,7 @@ export function ChoixChips<T extends string>({
 
   return (
     <fieldset className="mt-5">
-      <legend className="text-sm font-semibold text-neutral-900">{legend}</legend>
+      <legend className="text-sm font-semibold text-white">{legend}</legend>
       <div className="mt-2 flex flex-wrap gap-2">
         {(Object.keys(options) as T[]).map((value) => {
           const active = selected.includes(value);
@@ -38,7 +38,7 @@ export function ChoixChips<T extends string>({
               className={`rounded-full px-3.5 py-2 text-sm font-medium transition-colors ${
                 active
                   ? "bg-orange-500 text-white shadow-sm"
-                  : "bg-white text-neutral-800 ring-1 ring-neutral-200 hover:ring-orange-300"
+                  : "bg-neutral-900 text-white/90 ring-1 ring-white/10 hover:ring-orange-500/40"
               }`}
             >
               {options[value]}

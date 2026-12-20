@@ -37,25 +37,25 @@ export function EtapeSortie({
   return (
     <li className="relative pl-8">
       {/* Fil vertical de la frise */}
-      <span aria-hidden className="absolute left-3 top-0 h-full w-px bg-neutral-200" />
+      <span aria-hidden className="absolute left-3 top-0 h-full w-px bg-neutral-800" />
       <span
         aria-hidden
-        className="absolute left-0 top-1 flex h-6 w-6 items-center justify-center rounded-full bg-white text-sm ring-2 ring-orange-400"
+        className="absolute left-0 top-1 flex h-6 w-6 items-center justify-center rounded-full bg-neutral-900 text-sm ring-2 ring-orange-400"
       >
         {ICONE[etape.type]}
       </span>
 
       {etape.trajet && (
-        <p className="mb-1 text-xs text-neutral-500">
+        <p className="mb-1 text-xs text-white/60">
           {etape.trajet.km < 1.2 ? "🚶" : "🚗"} ≈ {formatDuree(etape.trajet.minutes)} ·{" "}
           {formatDistance(etape.trajet.km)}
         </p>
       )}
 
-      <p className="text-sm font-semibold text-neutral-900">
+      <p className="text-sm font-semibold text-white">
         {formatHeure(etape.debut)}
         {etape.type !== "nuit" && ` – ${formatHeure(etape.fin)}`}
-        <span className="ml-1 font-normal text-neutral-500">
+        <span className="ml-1 font-normal text-white/60">
           {etape.type === "repas" ? "Pause repas" : etape.type === "nuit" ? "Nuit sur place" : ""}
         </span>
       </p>
@@ -74,7 +74,7 @@ export function EtapeSortie({
             }
           />
         ) : (
-          <div className="rounded-2xl border border-dashed border-neutral-300 bg-white p-3 text-sm text-neutral-600">
+          <div className="rounded-2xl border border-dashed border-white/20 bg-neutral-900 p-3 text-sm text-white/70">
             Pas encore de restaurant référencé à proximité : prévoyez une pause dans un maquis
             du coin.
           </div>
@@ -86,7 +86,7 @@ export function EtapeSortie({
           <button
             type="button"
             onClick={() => setChoix((v) => !v)}
-            className="rounded-full bg-orange-50 px-3 py-1.5 text-orange-800 hover:bg-orange-100"
+            className="rounded-full bg-orange-500/15 px-3 py-1.5 text-orange-300 hover:bg-orange-500/25"
           >
             {choix ? "Fermer" : "Remplacer"}
           </button>
@@ -96,7 +96,7 @@ export function EtapeSortie({
           onClick={() => onDeplacer(-1)}
           disabled={index === 0}
           aria-label="Monter l'étape"
-          className="rounded-full bg-neutral-100 px-3 py-1.5 text-neutral-700 disabled:opacity-40"
+          className="rounded-full bg-white/10 px-3 py-1.5 text-white/80 disabled:opacity-40"
         >
           ↑
         </button>
@@ -105,14 +105,14 @@ export function EtapeSortie({
           onClick={() => onDeplacer(1)}
           disabled={index === total - 1}
           aria-label="Descendre l'étape"
-          className="rounded-full bg-neutral-100 px-3 py-1.5 text-neutral-700 disabled:opacity-40"
+          className="rounded-full bg-white/10 px-3 py-1.5 text-white/80 disabled:opacity-40"
         >
           ↓
         </button>
         <button
           type="button"
           onClick={onSupprimer}
-          className="rounded-full bg-neutral-100 px-3 py-1.5 text-neutral-700 hover:bg-red-50 hover:text-red-700"
+          className="rounded-full bg-white/10 px-3 py-1.5 text-white/80 hover:bg-red-500/15 hover:text-red-300"
         >
           Retirer
         </button>
@@ -128,10 +128,10 @@ export function EtapeSortie({
                   setChoix(false);
                   onRemplacer(alt.slug);
                 }}
-                className="w-full rounded-xl border border-neutral-200 bg-white px-3 py-2 text-left text-sm hover:border-orange-300"
+                className="w-full rounded-xl border border-white/10 bg-neutral-900 px-3 py-2 text-left text-sm hover:border-orange-500/40"
               >
-                <span className="font-semibold text-neutral-900">{alt.nom}</span>
-                {alt.address && <span className="block text-xs text-neutral-500">{alt.address}</span>}
+                <span className="font-semibold text-white">{alt.nom}</span>
+                {alt.address && <span className="block text-xs text-white/60">{alt.address}</span>}
               </button>
             </li>
           ))}

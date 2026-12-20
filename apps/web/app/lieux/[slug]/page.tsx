@@ -15,6 +15,7 @@ import {
 } from "@gosee/shared";
 import { AlerteLieu } from "@/components/AlerteLieu";
 import { AProximite } from "@/components/AProximite";
+import { EnTete } from "@/components/EnTete";
 import { FilAriane } from "@/components/FilAriane";
 import { InfosPratiques } from "@/components/InfosPratiques";
 import { lieuImageProps } from "@/lib/images";
@@ -106,13 +107,13 @@ export default async function LieuDetailPage({ params }: { params: Params }) {
   const lieux = await getAllLieux();
 
   return (
-    <main className="min-h-screen bg-neutral-50 pb-10">
+    <main className="min-h-screen bg-neutral-950 pb-10">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd(lieu, url)) }}
       />
 
-      <div className="relative aspect-[16/10] w-full overflow-hidden bg-neutral-200 sm:aspect-[16/7]">
+      <div className="relative aspect-[16/10] w-full overflow-hidden bg-neutral-800 sm:aspect-[16/7]">
         <Image
           {...lieuImageProps(lieu)}
           alt={lieu.nom}
@@ -121,14 +122,9 @@ export default async function LieuDetailPage({ params }: { params: Params }) {
           sizes="100vw"
           className="object-cover"
         />
-        <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/10 to-black/30" />
+        <div className="absolute inset-0 bg-gradient-to-t from-neutral-950 via-black/10 to-black/50" />
 
-        <Link
-          href="/"
-          className="absolute left-4 top-4 inline-flex items-center gap-1 rounded-full bg-white/90 px-3 py-1.5 text-sm font-medium text-neutral-900 shadow-sm backdrop-blur hover:bg-white"
-        >
-          ← Retour
-        </Link>
+        <EnTete surPhoto />
 
         <div className="absolute inset-x-0 bottom-0 mx-auto max-w-2xl px-4 pb-5">
           <span className="inline-flex items-center gap-1 rounded-full bg-white/90 px-2.5 py-1 text-xs font-semibold text-neutral-900 shadow-sm backdrop-blur">
@@ -156,7 +152,7 @@ export default async function LieuDetailPage({ params }: { params: Params }) {
       </div>
 
       {lieu.photos?.[0] && lieu.photo_credit && (
-        <p className="mx-auto max-w-2xl px-4 pt-1 text-right text-[11px] text-neutral-500">
+        <p className="mx-auto max-w-2xl px-4 pt-1 text-right text-[11px] text-white/60">
           {lieu.photo_source ? (
             <a href={lieu.photo_source} target="_blank" rel="noopener noreferrer" className="hover:underline">
               {lieu.photo_credit}
@@ -183,41 +179,41 @@ export default async function LieuDetailPage({ params }: { params: Params }) {
         {lieu.alerte && <AlerteLieu message={lieu.alerte} />}
 
         {lieu.description && (
-          <p className="mt-4 leading-relaxed text-neutral-700">{lieu.description}</p>
+          <p className="mt-4 leading-relaxed text-white/80">{lieu.description}</p>
         )}
 
         <InfosPratiques lieu={lieu} />
 
-        <dl className="mt-6 divide-y divide-neutral-200 rounded-xl border border-neutral-200 bg-white shadow-sm">
+        <dl className="mt-6 divide-y divide-white/10 rounded-xl border border-white/10 bg-neutral-900 shadow-sm">
           {lieu.address && (
             <div className="flex justify-between gap-4 px-4 py-3">
-              <dt className="text-sm text-neutral-500">Adresse</dt>
-              <dd className="text-right text-sm text-neutral-900">{lieu.address}</dd>
+              <dt className="text-sm text-white/60">Adresse</dt>
+              <dd className="text-right text-sm text-white">{lieu.address}</dd>
             </div>
           )}
           <div className="flex justify-between gap-4 px-4 py-3">
-            <dt className="text-sm text-neutral-500">Horaires</dt>
+            <dt className="text-sm text-white/60">Horaires</dt>
             <dd
-              className={`text-right text-sm ${lieu.horaires ? "text-neutral-900" : "text-neutral-400"}`}
+              className={`text-right text-sm ${lieu.horaires ? "text-white" : "text-white/50"}`}
             >
               {lieu.horaires ?? "Non renseignés"}
             </dd>
           </div>
           {lieu.contact && (
             <div className="flex justify-between gap-4 px-4 py-3">
-              <dt className="text-sm text-neutral-500">Téléphone</dt>
-              <dd className="text-right text-sm text-neutral-900">{lieu.contact}</dd>
+              <dt className="text-sm text-white/60">Téléphone</dt>
+              <dd className="text-right text-sm text-white">{lieu.contact}</dd>
             </div>
           )}
           {lieu.website && (
             <div className="flex justify-between gap-4 px-4 py-3">
-              <dt className="text-sm text-neutral-500">Site web</dt>
+              <dt className="text-sm text-white/60">Site web</dt>
               <dd className="text-right text-sm">
                 <a
                   href={lieu.website}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="text-emerald-700 hover:underline"
+                  className="text-orange-400 hover:underline"
                 >
                   {lieu.website.replace(/^https?:\/\//, "")}
                 </a>
@@ -231,7 +227,7 @@ export default async function LieuDetailPage({ params }: { params: Params }) {
             href={lieu.google_maps_url}
             target="_blank"
             rel="noopener noreferrer"
-            className="mt-6 block rounded-lg bg-emerald-600 px-4 py-3 text-center font-medium text-white shadow-sm transition-colors hover:bg-emerald-700"
+            className="mt-6 block rounded-lg bg-orange-500 px-4 py-3 text-center font-medium text-white shadow-sm transition-colors hover:bg-orange-600"
           >
             Voir l&apos;itinéraire sur Google Maps
           </a>
@@ -240,14 +236,14 @@ export default async function LieuDetailPage({ params }: { params: Params }) {
         {!lieu.alerte && lieu.category !== "hotel" && lieu.category !== "restaurant" && (
           <Link
             href={`/creer-ma-sortie?ancre=${lieu.slug}`}
-            className="mt-3 block rounded-lg border border-orange-400 px-4 py-3 text-center font-medium text-orange-700 transition-colors hover:bg-orange-50"
+            className="mt-3 block rounded-lg border border-orange-400 px-4 py-3 text-center font-medium text-orange-400 transition-colors hover:bg-orange-500/15"
           >
             🗺️ Créer ma sortie autour de ce lieu
           </Link>
         )}
 
         {lieu.source === "OpenStreetMap" && (
-          <p className="mt-3 text-xs text-neutral-500">
+          <p className="mt-3 text-xs text-white/60">
             Données ©{" "}
             <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer" className="underline">
               contributeurs OpenStreetMap

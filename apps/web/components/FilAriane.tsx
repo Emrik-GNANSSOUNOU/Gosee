@@ -9,18 +9,18 @@ export function FilAriane({ crumbs, className = "" }: { crumbs: Crumb[]; classNa
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd(crumbs)) }}
       />
-      <ol className="flex flex-wrap items-center gap-1 text-sm text-neutral-500">
+      <ol className="flex flex-wrap items-center gap-1 text-sm text-white/60">
         {crumbs.map((crumb, i) => {
           const last = i === crumbs.length - 1;
           return (
             <li key={crumb.path} className="flex items-center gap-1">
               {i > 0 && <span aria-hidden>›</span>}
               {last ? (
-                <span aria-current="page" className="font-medium text-neutral-800">
+                <span aria-current="page" className="font-medium text-white/90">
                   {crumb.name}
                 </span>
               ) : (
-                <Link href={crumb.path} className="hover:text-neutral-900 hover:underline">
+                <Link href={crumb.path} className="hover:text-white hover:underline">
                   {crumb.name}
                 </Link>
               )}

@@ -12,6 +12,7 @@ import { RecoBanner } from "@/components/RecoBanner";
 import { CATEGORY_COPY, categoriesDisponibles, dansLePaysPrincipal } from "@/lib/categories";
 import { getAllLieux } from "@/lib/lieux";
 import { absoluteUrl } from "@/lib/seo";
+import { EnTete } from "@/components/EnTete";
 
 type Params = Promise<{ slug: string }>;
 
@@ -53,7 +54,8 @@ export default async function CategoryPage({ params }: { params: Params }) {
   const copy = CATEGORY_COPY[category];
 
   return (
-    <main className="min-h-screen bg-neutral-50">
+    <main className="min-h-screen bg-neutral-950">
+      <EnTete />
       <div className="mx-auto max-w-5xl px-4 py-6">
         <FilAriane
           crumbs={[
@@ -62,10 +64,10 @@ export default async function CategoryPage({ params }: { params: Params }) {
           ]}
         />
         <header className="mb-6 mt-3">
-          <h1 className="text-3xl font-extrabold tracking-tight text-neutral-900">
+          <h1 className="text-3xl font-extrabold tracking-tight text-white">
             {copy.h1(pays)}
           </h1>
-          <p className="mt-2 max-w-3xl text-neutral-600">{copy.intro(pays)}</p>
+          <p className="mt-2 max-w-3xl text-white/70">{copy.intro(pays)}</p>
         </header>
 
         <RecoBanner />

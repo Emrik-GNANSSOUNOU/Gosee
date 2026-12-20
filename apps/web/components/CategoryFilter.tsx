@@ -44,8 +44,8 @@ export function CategoryFilter({
           aria-current={active === option.value ? "page" : undefined}
           className={`shrink-0 rounded-full border px-4 py-1.5 text-sm font-medium transition-colors ${
             active === option.value
-              ? "border-emerald-600 bg-emerald-600 text-white"
-              : "border-neutral-300 bg-white text-neutral-700 hover:border-emerald-600"
+              ? "border-orange-500 bg-orange-500 text-white"
+              : "border-white/20 bg-neutral-900 text-white/80 hover:border-orange-500"
           }`}
         >
           <span aria-hidden className="mr-1">

@@ -106,7 +106,7 @@ export function Recommandeur({ lieux }: { lieux: Lieu[] }) {
 
   return (
     <div>
-      <div className="rounded-2xl bg-white p-4 shadow-sm ring-1 ring-neutral-900/5 sm:p-5">
+      <div className="rounded-2xl bg-neutral-900 p-4 shadow-sm ring-1 ring-white/10 sm:p-5">
         <ChoixChips
           legend="Quel budget par personne ?"
           options={PRICE_LEVEL_LABELS}
@@ -135,13 +135,13 @@ export function Recommandeur({ lieux }: { lieux: Lieu[] }) {
 
         <div className="mt-5">
           {position ? (
-            <p className="flex items-center gap-2 text-sm font-medium text-emerald-700">
+            <p className="flex items-center gap-2 text-sm font-medium text-orange-400">
               <span aria-hidden>📍</span>
               Position prise en compte
               <button
                 type="button"
                 onClick={() => setPosition(null)}
-                className="ml-auto shrink-0 text-xs text-neutral-500 underline"
+                className="ml-auto shrink-0 text-xs text-white/60 underline"
               >
                 Retirer
               </button>
@@ -151,19 +151,19 @@ export function Recommandeur({ lieux }: { lieux: Lieu[] }) {
               type="button"
               onClick={requestPosition}
               disabled={geoStatus === "loading"}
-              className="flex w-full items-center justify-center gap-2 rounded-xl border border-emerald-600 px-4 py-2.5 text-sm font-semibold text-emerald-700 transition-colors hover:bg-emerald-50 disabled:opacity-60"
+              className="flex w-full items-center justify-center gap-2 rounded-xl border border-orange-500 px-4 py-2.5 text-sm font-semibold text-orange-400 transition-colors hover:bg-white/5 disabled:opacity-60"
             >
               <span aria-hidden>📍</span>
               {geoStatus === "loading" ? "Localisation…" : "Utiliser ma position (recommandé)"}
             </button>
           )}
           {geoStatus === "denied" && (
-            <p className="mt-1.5 text-xs text-neutral-500">
+            <p className="mt-1.5 text-xs text-white/60">
               Localisation refusée — les suggestions couvriront tout le pays.
             </p>
           )}
           {geoStatus === "unsupported" && (
-            <p className="mt-1.5 text-xs text-neutral-500">
+            <p className="mt-1.5 text-xs text-white/60">
               Géolocalisation indisponible sur cet appareil.
             </p>
           )}
@@ -173,7 +173,7 @@ export function Recommandeur({ lieux }: { lieux: Lieu[] }) {
           type="button"
           onClick={trouver}
           disabled={!complet}
-          className="mt-5 w-full rounded-xl bg-orange-500 px-4 py-3.5 text-base font-bold text-white shadow-md shadow-orange-500/25 transition-colors hover:bg-orange-600 disabled:cursor-not-allowed disabled:bg-neutral-300 disabled:shadow-none"
+          className="mt-5 w-full rounded-xl bg-orange-500 px-4 py-3.5 text-base font-bold text-white shadow-md shadow-orange-500/25 transition-colors hover:bg-orange-600 disabled:cursor-not-allowed disabled:bg-neutral-700 disabled:shadow-none"
         >
           {complet ? "Trouver mes idées de sortie" : "Budget, temps et groupe requis"}
         </button>
@@ -182,19 +182,19 @@ export function Recommandeur({ lieux }: { lieux: Lieu[] }) {
       <div ref={resultsRef} className="scroll-mt-4">
         {resultat && (
           <section className="mt-6">
-            <h2 className="text-xl font-extrabold text-neutral-900">
+            <h2 className="text-xl font-extrabold text-white">
               {resultat.recommandations.length > 0
                 ? "Voilà ce que tu peux faire"
                 : "Aucune idée pour ces critères"}
             </h2>
             {resultat.elargi && (
-              <p className="mt-1 text-sm text-neutral-600">
+              <p className="mt-1 text-sm text-white/70">
                 Rien ne correspond exactement à ces ambiances : voici d&apos;autres idées qui
                 tiennent dans ton budget et ton temps.
               </p>
             )}
             {resultat.recommandations.length === 0 && (
-              <p className="mt-1 text-sm text-neutral-600">
+              <p className="mt-1 text-sm text-white/70">
                 Essaie un budget plus large ou davantage de temps
                 {position ? ", ou retire ta position pour voir tout le pays" : ""}.
               </p>
@@ -205,7 +205,7 @@ export function Recommandeur({ lieux }: { lieux: Lieu[] }) {
                   <RecommandationCard reco={reco} rang={i + 1} />
                   <Link
                     href={`/creer-ma-sortie?ancre=${reco.lieu.slug}`}
-                    className="mt-1 inline-block px-1 text-sm font-medium text-orange-700 hover:underline"
+                    className="mt-1 inline-block px-1 text-sm font-medium text-orange-400 hover:underline"
                   >
                     🗺️ Construire ma sortie autour de cette idée →
                   </Link>

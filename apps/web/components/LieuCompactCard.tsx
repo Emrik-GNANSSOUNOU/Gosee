@@ -17,9 +17,9 @@ export function LieuCompactCard({
   return (
     <Link
       href={`/lieux/${lieu.slug}`}
-      className="group flex gap-3 overflow-hidden rounded-2xl bg-white p-3 shadow-sm ring-1 ring-neutral-900/5 transition-shadow hover:shadow-lg"
+      className="group flex gap-3 overflow-hidden rounded-2xl bg-neutral-900 p-3 shadow-sm ring-1 ring-white/10 transition-shadow hover:shadow-lg"
     >
-      <div className="relative h-24 w-24 shrink-0 overflow-hidden rounded-xl bg-neutral-100 sm:h-28 sm:w-28">
+      <div className="relative h-24 w-24 shrink-0 overflow-hidden rounded-xl bg-white/10 sm:h-28 sm:w-28">
         <Image
           {...lieuImageProps(lieu)}
           alt={lieu.nom}
@@ -35,16 +35,16 @@ export function LieuCompactCard({
       </div>
 
       <div className="min-w-0 flex-1">
-        <p className="text-xs font-medium text-neutral-500">
+        <p className="text-xs font-medium text-white/60">
           {CATEGORY_LABELS[lieu.category]}
           {lieu.department && ` · ${lieu.department}`}
         </p>
-        <p className="mt-0.5 font-bold leading-snug text-neutral-900">{lieu.nom}</p>
+        <p className="mt-0.5 font-bold leading-snug text-white">{lieu.nom}</p>
         <ul className="mt-1.5 flex flex-wrap gap-1">
           {chips.map((chip) => (
             <li
               key={chip}
-              className="rounded-full bg-orange-50 px-2 py-0.5 text-xs font-medium text-orange-800"
+              className="rounded-full bg-orange-500/15 px-2 py-0.5 text-xs font-medium text-orange-300"
             >
               {chip}
             </li>

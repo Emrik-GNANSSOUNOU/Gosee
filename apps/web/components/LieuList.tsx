@@ -11,7 +11,7 @@ import {
 } from "@gosee/shared";
 import { CategoryFilter } from "./CategoryFilter";
 import { GeoFilter } from "./GeoFilter";
-import { LieuCard } from "./LieuCard";
+import { AfficheLieu } from "./RangeeLieux";
 
 // `lieux` arrive déjà filtré par catégorie (chaque catégorie est sa propre
 // page) ; ce composant ne gère que le filtre « Autour de moi ».
@@ -43,22 +43,23 @@ export function LieuList({
       <CategoryFilter active={activeCategory} disponibles={categories} />
 
       <h2 className="sr-only">Lieux</h2>
-      <p className="mt-4 text-sm text-neutral-500">
+      <p className="mt-4 text-sm text-white/60">
         {filtered.length} lieu{filtered.length > 1 ? "x" : ""}
       </p>
 
-      <div className="mt-4 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
+      <div className="mt-4 grid grid-cols-2 gap-2.5 sm:grid-cols-3 sm:gap-3 lg:grid-cols-4">
         {filtered.map((lieu) => (
-          <LieuCard
+          <AfficheLieu
             key={lieu.id}
             lieu={lieu}
+            enGrille
             distanceKm={position ? distanceToLieu(lieu, position) : null}
           />
         ))}
       </div>
 
       {filtered.length === 0 && (
-        <p className="mt-8 text-center text-neutral-500">
+        <p className="mt-8 text-center text-white/60">
           Aucun lieu ne correspond à ces critères pour le moment.
         </p>
       )}

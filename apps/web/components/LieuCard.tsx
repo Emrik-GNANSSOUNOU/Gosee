@@ -7,9 +7,9 @@ export function LieuCard({ lieu, distanceKm }: { lieu: Lieu; distanceKm?: number
   return (
     <Link
       href={`/lieux/${lieu.slug}`}
-      className="group block overflow-hidden rounded-2xl bg-white shadow-sm ring-1 ring-neutral-900/5 transition-all duration-300 hover:-translate-y-1 hover:shadow-xl"
+      className="group block overflow-hidden rounded-2xl bg-neutral-900 shadow-sm ring-1 ring-white/10 transition-all duration-300 hover:-translate-y-1 hover:shadow-xl"
     >
-      <div className="relative aspect-[4/3] w-full overflow-hidden bg-neutral-100">
+      <div className="relative aspect-[4/3] w-full overflow-hidden bg-white/10">
         <Image
           {...lieuImageProps(lieu)}
           alt={lieu.nom}
@@ -49,9 +49,9 @@ export function LieuCard({ lieu, distanceKm }: { lieu: Lieu; distanceKm?: number
 
       <div className="p-4">
         {lieu.description && (
-          <p className="line-clamp-2 text-sm text-neutral-600">{lieu.description}</p>
+          <p className="line-clamp-2 text-sm text-white/70">{lieu.description}</p>
         )}
-        <p className="mt-3 flex items-center gap-1 text-sm font-medium text-emerald-700 transition-all duration-300 group-hover:gap-2">
+        <p className="mt-3 flex items-center gap-1 text-sm font-medium text-orange-400 transition-all duration-300 group-hover:gap-2">
           Découvrir
           <span aria-hidden>→</span>
         </p>

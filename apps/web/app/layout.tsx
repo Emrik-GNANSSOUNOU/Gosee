@@ -38,13 +38,13 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="fr">
-      <body className="bg-neutral-50 text-neutral-900 antialiased">
+    <html lang="fr" className="[color-scheme:dark]">
+      <body className="bg-neutral-950 text-white antialiased">
         {children}
-        <footer className="border-t border-neutral-200 bg-neutral-50">
-          <div className="mx-auto flex max-w-5xl flex-wrap items-center justify-between gap-2 px-4 py-6 text-sm text-neutral-500">
+        <footer className="border-t border-white/10 bg-neutral-950">
+          <div className="mx-auto flex max-w-5xl flex-wrap items-center justify-between gap-2 px-4 py-6 text-sm text-white/60">
             <p>© {new Date().getFullYear()} Gosee</p>
-            <Link href="/a-propos" className="font-medium text-neutral-600 hover:text-neutral-900">
+            <Link href="/a-propos" className="font-medium text-white/70 hover:text-white">
               À propos de Gosee
             </Link>
           </div>

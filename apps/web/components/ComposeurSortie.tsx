@@ -127,23 +127,23 @@ export function ComposeurSortie({ lieux, villes }: { lieux: Lieu[]; villes: Vill
 
   return (
     <div>
-      <div className="rounded-2xl bg-white p-4 shadow-sm ring-1 ring-neutral-900/5 sm:p-5">
+      <div className="rounded-2xl bg-neutral-900 p-4 shadow-sm ring-1 ring-white/10 sm:p-5">
         {ancreLieu && (
-          <p className="mb-1 rounded-lg bg-orange-50 px-3 py-2 text-sm text-orange-900">
+          <p className="mb-1 rounded-lg bg-orange-500/15 px-3 py-2 text-sm text-orange-200">
             Sortie construite autour de <strong>{ancreLieu.nom}</strong>
           </p>
         )}
 
         <fieldset className="mt-3">
-          <legend className="text-sm font-semibold text-neutral-900">D&apos;où partez-vous ?</legend>
+          <legend className="text-sm font-semibold text-white">D&apos;où partez-vous ?</legend>
           <div className="mt-2 flex flex-wrap gap-2">
             <button
               type="button"
               onClick={localiser}
               className={`rounded-full px-3.5 py-2 text-sm font-medium ${
                 depart?.label === "Ma position"
-                  ? "bg-emerald-600 text-white"
-                  : "bg-white text-emerald-700 ring-1 ring-emerald-600"
+                  ? "bg-orange-500 text-white"
+                  : "bg-neutral-900 text-orange-400 ring-1 ring-orange-500"
               }`}
             >
               📍 {geo === "loading" ? "Localisation…" : "Ma position"}
@@ -155,7 +155,7 @@ export function ComposeurSortie({ lieux, villes }: { lieux: Lieu[]; villes: Vill
                 const v = villes.find((x) => x.nom === e.target.value);
                 if (v) setDepart({ label: v.nom, pos: { lat: v.lat, lng: v.lng } });
               }}
-              className="rounded-full bg-white px-3.5 py-2 text-sm text-neutral-800 ring-1 ring-neutral-200"
+              className="rounded-full bg-neutral-900 px-3.5 py-2 text-sm text-white/90 ring-1 ring-white/10"
             >
               <option value="">Ou choisir une ville…</option>
               {villes.map((v) => (
@@ -166,7 +166,7 @@ export function ComposeurSortie({ lieux, villes }: { lieux: Lieu[]; villes: Vill
             </select>
           </div>
           {geo === "denied" && (
-            <p className="mt-1.5 text-xs text-neutral-500">
+            <p className="mt-1.5 text-xs text-white/60">
               Localisation indisponible : choisissez une ville de départ.
             </p>
           )}
@@ -184,7 +184,7 @@ export function ComposeurSortie({ lieux, villes }: { lieux: Lieu[]; villes: Vill
           type="button"
           onClick={composer}
           disabled={!criteres}
-          className="mt-5 w-full rounded-xl bg-orange-500 px-4 py-3.5 text-base font-bold text-white shadow-md shadow-orange-500/25 hover:bg-orange-600 disabled:cursor-not-allowed disabled:bg-neutral-300 disabled:shadow-none"
+          className="mt-5 w-full rounded-xl bg-orange-500 px-4 py-3.5 text-base font-bold text-white shadow-md shadow-orange-500/25 hover:bg-orange-600 disabled:cursor-not-allowed disabled:bg-neutral-700 disabled:shadow-none"
         >
           {!criteres ? "Départ, temps et budget requis" : etapes ? "Recomposer ma sortie" : "Composer ma sortie"}
         </button>
@@ -192,10 +192,10 @@ export function ComposeurSortie({ lieux, villes }: { lieux: Lieu[]; villes: Vill
 
       {sortie && criteres && etapes && (
         <section className="mt-6">
-          <h2 className="text-xl font-extrabold text-neutral-900">Votre sortie</h2>
+          <h2 className="text-xl font-extrabold text-white">Votre sortie</h2>
 
           {sortie.etapes.length === 0 ? (
-            <p className="mt-2 text-sm text-neutral-600">
+            <p className="mt-2 text-sm text-white/70">
               Aucune sortie ne tient dans ce temps et ce budget depuis ce point de départ. Essayez
               plus de temps ou un budget plus large.
             </p>
@@ -247,7 +247,7 @@ export function ComposeurSortie({ lieux, villes }: { lieux: Lieu[]; villes: Vill
                 ))}
               </ol>
 
-              <p className="mt-4 text-xs text-neutral-500">
+              <p className="mt-4 text-xs text-white/60">
                 Horaires et trajets estimés à titre indicatif : Google Maps donne le temps de trajet
                 réel.
               </p>
@@ -258,7 +258,7 @@ export function ComposeurSortie({ lieux, villes }: { lieux: Lieu[]; villes: Vill
                     href={maps}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="flex-1 rounded-xl bg-emerald-600 px-4 py-3 text-center font-semibold text-white hover:bg-emerald-700"
+                    className="flex-1 rounded-xl bg-orange-500 px-4 py-3 text-center font-semibold text-white hover:bg-orange-600"
                   >
                     Ouvrir l&apos;itinéraire dans Google Maps
                   </a>
@@ -266,7 +266,7 @@ export function ComposeurSortie({ lieux, villes }: { lieux: Lieu[]; villes: Vill
                 <button
                   type="button"
                   onClick={partager}
-                  className="flex-1 rounded-xl border border-emerald-600 px-4 py-3 font-semibold text-emerald-700 hover:bg-emerald-50"
+                  className="flex-1 rounded-xl border border-orange-500 px-4 py-3 font-semibold text-orange-400 hover:bg-white/5"
                 >
                   {copie ? "Lien copié ✓" : "Partager cette sortie"}
                 </button>
@@ -281,9 +281,9 @@ export function ComposeurSortie({ lieux, villes }: { lieux: Lieu[]; villes: Vill
 
 function Resume({ titre, valeur }: { titre: string; valeur: string }) {
   return (
-    <div className="rounded-xl bg-white p-2.5 ring-1 ring-neutral-900/5">
-      <p className="text-[11px] font-medium uppercase tracking-wide text-neutral-500">{titre}</p>
-      <p className="mt-0.5 text-sm font-bold text-neutral-900">{valeur}</p>
+    <div className="rounded-xl bg-neutral-900 p-2.5 ring-1 ring-white/10">
+      <p className="text-[11px] font-medium uppercase tracking-wide text-white/60">{titre}</p>
+      <p className="mt-0.5 text-sm font-bold text-white">{valeur}</p>
     </div>
   );
 }

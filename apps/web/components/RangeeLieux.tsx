@@ -11,18 +11,29 @@ function formatDistance(km: number): string {
   return km < 1 ? `${Math.round(km * 1000)} m` : `${km.toFixed(km < 10 ? 1 : 0)} km`;
 }
 
-export function AfficheLieu({ lieu, distanceKm }: { lieu: Lieu; distanceKm?: number | null }) {
+export function AfficheLieu({
+  lieu,
+  distanceKm,
+  enGrille = false,
+}: {
+  lieu: Lieu;
+  distanceKm?: number | null;
+  // Dans une grille (pages catégorie), la carte prend la largeur de sa case.
+  enGrille?: boolean;
+}) {
   return (
     <Link
       href={`/lieux/${lieu.slug}`}
-      className="group relative block w-36 shrink-0 snap-start overflow-hidden rounded-xl bg-neutral-800 ring-1 ring-white/5 sm:w-48"
+      className={`group relative block overflow-hidden rounded-xl bg-neutral-800 ring-1 ring-white/5 ${
+        enGrille ? "w-full" : "w-36 shrink-0 snap-start sm:w-48"
+      }`}
     >
       <div className="relative aspect-[3/4] w-full">
         <Image
           {...lieuImageProps(lieu)}
           alt={lieu.nom}
           fill
-          sizes="(min-width: 640px) 192px, 144px"
+          sizes={enGrille ? "(min-width: 1024px) 25vw, (min-width: 640px) 33vw, 50vw" : "(min-width: 640px) 192px, 144px"}
           className="object-cover transition-transform duration-500 group-hover:scale-105"
         />
         <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/10 to-transparent" />
