@@ -48,7 +48,14 @@ export default async function CategoryPage({ params }: { params: Params }) {
   if (!category) notFound();
 
   const all = await getAllLieux();
-  const lieux = all.filter((l) => l.category === category);
+  // Vraies photos d'abord, puis les mieux notés : comme les rangées de l'accueil.
+  const lieux = all
+    .filter((l) => l.category === category)
+    .sort(
+      (a, b) =>
+        Number(Boolean(b.photos?.length)) - Number(Boolean(a.photos?.length)) ||
+        (b.rating ?? 0) - (a.rating ?? 0),
+    );
   if (lieux.length === 0) notFound();
   const pays = dansLePaysPrincipal(all);
   const copy = CATEGORY_COPY[category];
