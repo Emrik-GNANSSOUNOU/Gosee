@@ -34,7 +34,7 @@ export function CategoryFilter({
   return (
     <nav
       aria-label="Catégories"
-      className="flex gap-2 overflow-x-auto pb-2 -mx-4 px-4 sm:mx-0 sm:px-0 sm:flex-wrap"
+      className="flex gap-2 overflow-x-auto pb-2 -mx-4 px-4 [scrollbar-width:none] sm:mx-0 sm:px-0 sm:flex-wrap [&::-webkit-scrollbar]:hidden"
     >
       {options.map((option) => (
         <Link

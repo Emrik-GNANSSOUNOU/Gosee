@@ -45,7 +45,7 @@ export function GeoFilter({ position, radiusKm, onPositionChange, onRadiusChange
           type="button"
           onClick={requestPosition}
           disabled={status === "loading"}
-          className="group flex w-full items-center gap-3 rounded-2xl bg-gradient-to-r from-orange-600 to-amber-500 p-4 text-left shadow-md shadow-orange-600/20 transition-transform hover:scale-[1.01] active:scale-[0.99] disabled:opacity-70 sm:p-5"
+          className="group flex w-full items-center gap-3 rounded-2xl bg-white/10 p-4 text-left ring-1 ring-white/10 hover:bg-white/15 transition-transform hover:scale-[1.01] active:scale-[0.99] disabled:opacity-70 sm:p-5"
         >
           <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-white/20 text-2xl">
             <span aria-hidden>📍</span>
@@ -80,7 +80,7 @@ export function GeoFilter({ position, radiusKm, onPositionChange, onRadiusChange
   }
 
   return (
-    <div className="mb-5 rounded-2xl bg-gradient-to-r from-orange-600 to-amber-500 p-4 shadow-md shadow-orange-600/20 sm:p-5">
+    <div className="mb-5 rounded-2xl bg-white/10 p-4 ring-1 ring-white/10 sm:p-5">
       <div className="flex items-center justify-between gap-2">
         <span className="flex items-center gap-2 text-base font-bold text-white sm:text-lg">
           <span aria-hidden>📍</span>
@@ -103,7 +103,7 @@ export function GeoFilter({ position, radiusKm, onPositionChange, onRadiusChange
             onClick={() => onRadiusChange(km)}
             className={`shrink-0 rounded-full px-3 py-1 text-sm font-medium transition-colors ${
               radiusKm === km
-                ? "bg-neutral-900 text-orange-400"
+                ? "bg-orange-500 text-white"
                 : "bg-white/15 text-white hover:bg-white/25"
             }`}
           >
@@ -114,7 +114,7 @@ export function GeoFilter({ position, radiusKm, onPositionChange, onRadiusChange
           type="button"
           onClick={() => onRadiusChange(null)}
           className={`shrink-0 rounded-full px-3 py-1 text-sm font-medium transition-colors ${
-            radiusKm === null ? "bg-neutral-900 text-orange-400" : "bg-white/15 text-white hover:bg-white/25"
+            radiusKm === null ? "bg-orange-500 text-white" : "bg-white/15 text-white hover:bg-white/25"
           }`}
         >
           Tout voir
